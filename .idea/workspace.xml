@@ -6,7 +6,25 @@
   <component name="ChangeListManager">
     <list default="true" id="e7897680-678c-4a18-8f68-a3478c9045f1" name="Changes" comment=".">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/valentines.html" beforeDir="false" afterPath="$PROJECT_DIR$/valentines.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo1.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo1.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo10.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo10.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo11.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo11.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo12.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo12.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo13.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo13.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo14.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo14.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo15.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo15.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo16.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo16.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo17.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo17.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo18.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo18.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo2.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo2.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo3.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo3.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo4.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo4.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo5.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo5.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo6.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo6.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo7.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo7.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo8.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo8.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photo9.jpg.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/images/photo9.jpg.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/photos.html" beforeDir="false" afterPath="$PROJECT_DIR$/photos.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +41,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "anastasden06-sketch"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/anastasden06-sketch/valentine-site.git",
+    "accountId": "5aa9a91a-fc1d-4ad0-94b0-7132968ad157"
+  }
+}]]></component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -62,6 +92,7 @@
       <recent name="C:\Users\anast\OneDrive\Documents\valentine-site" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\anast\OneDrive\Documents\valentine-site\images" />
       <recent name="C:\Users\anast\OneDrive\Documents\valentine-site" />
     </key>
   </component>
@@ -80,7 +111,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1771125803328</updated>
-      <workItem from="1771125804358" duration="9691000" />
+      <workItem from="1771125804358" duration="12179000" />
     </task>
     <task id="LOCAL-00001" summary="https://github.com/anastasden06-sketch/valentine-site.git">
       <option name="closed" value="true" />
