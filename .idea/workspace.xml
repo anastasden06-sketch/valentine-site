@@ -4,16 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e7897680-678c-4a18-8f68-a3478c9045f1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/valentine-site.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/photos.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/valentines.html" afterDir="false" />
-    </list>
+    <list default="true" id="e7897680-678c-4a18-8f68-a3478c9045f1" name="Changes" comment="https://github.com/anastasden06-sketch/valentine-site.git" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -85,11 +76,25 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1771125803328</updated>
-      <workItem from="1771125804358" duration="6241000" />
+      <workItem from="1771125804358" duration="6591000" />
     </task>
+    <task id="LOCAL-00001" summary="https://github.com/anastasden06-sketch/valentine-site.git">
+      <option name="closed" value="true" />
+      <created>1771132423751</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1771132423751</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="m" />
+    <MESSAGE value="https://github.com/anastasden06-sketch/valentine-site.git" />
+    <option name="LAST_COMMIT_MESSAGE" value="https://github.com/anastasden06-sketch/valentine-site.git" />
   </component>
 </project>
